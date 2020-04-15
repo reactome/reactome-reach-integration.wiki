@@ -10,7 +10,7 @@ The benefit of using systemd is it's `Restart=always` directive that restarts th
 
 To enable the REACH systemd service, create the `reach.service` file with the following contents at `/etc/systemd/user` if it does not already exist.
 
-```toml
+```config
 [Unit]
 Description=REACH Process Server
 
