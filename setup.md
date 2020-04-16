@@ -44,9 +44,10 @@ index efecbd902..e3c2cece2 100644
 
  # number of simultaneous threads to use for parallelization
 -threadLimit = 2
-+threadLimit = 8
++threadLimit = 4
 
  # verbose logging
+# remember to set this false in a production environment to control the output
  verbose = true
 ```
 
