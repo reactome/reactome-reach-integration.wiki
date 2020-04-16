@@ -19,7 +19,7 @@ Edit `main/src/main/resources/application.conf`
 
 1) Set `rootDir` to the directory that will hold the `papers` and `output` directories.
 2) Limit output types to `fries`.
-3) Increase number of threads used to process the papers (the `RWS00061` server has 8 cores, so 8 threads is suitable).
+3) Increase number of threads used to process the papers (the `RWS00061` server has 8 cores, so 4 threads is suitable by removing 4 cores for other processes).
 
 ```diff
 diff --git a/main/src/main/resources/application.conf b/main/src/main/resources/application.conf
